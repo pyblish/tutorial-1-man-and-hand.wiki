@@ -1,15 +1,15 @@
 ![image](https://cloud.githubusercontent.com/assets/2152766/5592097/17eca316-91ac-11e4-946f-aae6edbbb566.png)
 
-### Man and Hand
-
-This tutorial will illustrate how to synchronise two assets by artists committing to a common interface. 
-
 **Prerequisites**
 
 | Requirement  | Description
 |--------------|------------
 | OS           | Windows, Linux or OSX
 | Host         | Autodesk Maya 2013 +
+
+### Man and Hand
+
+This tutorial will illustrate how to synchronise two assets by artists committing to a common interface. 
 
 ##### Goal
 

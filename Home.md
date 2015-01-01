@@ -30,8 +30,8 @@ The tutorial relies on the use of the Git versioning system for tutorial content
 
 You can download and install Git from http://git-scm.com/download. Once installed you should have access to the git command line tool. The main commands that you will need to use are:
 
-- `git clone   ` : clone a remote repository onto your local machine
-- `git checkout` : check out a particular branch or a tagged version of the code to hack on
+- `git clone   ` : Download a remote repository
+- `git checkout` : Align your downloaded repository with a "checkpoint"
 
 ### Download Tutorial Content
 

@@ -6,8 +6,10 @@ This tutorial will illustrate how to synchronise two assets by artists committin
 
 **Prerequisites**
 
-- Any major OS - Windows, Linux, OSX
-- Autodesk Maya 2013 +
+| Requirement  | Description
+|--------------|------------
+| OS           | Windows, Linux or OSX
+| Host         | Autodesk Maya 2013 +
 
 ##### Goal
 

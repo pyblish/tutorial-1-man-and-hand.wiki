@@ -10,9 +10,9 @@ In the `tutorial-1-man-and-hand` directory, run this command:
 git checkout -f step-0
 ```
 
-![image](https://cloud.githubusercontent.com/assets/2152766/5592756/ce470bd4-91d8-11e4-8e1e-34e0a797eb63.png)
-
 This resets your workspace to step 0 of the tutorial, which is a skeleton directory layout and Maya launch wrapper. We will customise this wrapper next.
+
+![image](https://cloud.githubusercontent.com/assets/2152766/5592756/ce470bd4-91d8-11e4-8e1e-34e0a797eb63.png)
 
 ### Wrapper
 

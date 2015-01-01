@@ -14,6 +14,26 @@ This resets your workspace to step 0 of the tutorial, which is a skeleton direct
 
 ![image](https://cloud.githubusercontent.com/assets/2152766/5592756/ce470bd4-91d8-11e4-8e1e-34e0a797eb63.png)
 
+### Installing Pyblish
+
+To follow along with this tutorial, you will need to install Pyblish and it's integration for Maya. It is recommended to perform the following steps within a virtual environment.
+
+1. Install Pyblish
+
+ ```bash
+$ virtualenv pyblish-tutorial --no-site-packages
+$ pyblish-tutorial\Scripts\activate
+(pyblish-tutorial) $ pip install pyblish-maya
+```
+
+2. Testing the installation
+
+ ```bash
+$ pyblish test
+```
+
+It should produce a number of messages, ending with `OK`.
+
 ### Wrapper
 
 ![image](https://cloud.githubusercontent.com/assets/2152766/5592763/41c1ebce-91d9-11e4-9d87-dae094661eaf.png)

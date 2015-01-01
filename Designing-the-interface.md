@@ -1,6 +1,6 @@
 ![image](https://cloud.githubusercontent.com/assets/2152766/5592106/4fa3d6b2-91ac-11e4-8740-c8538d9be9de.png)
 
-For an interface, the `arm` will provide for a matrix with which the `hand` will "connect" with and let it drive it's overall motion.
+For an interface, the `arm` will provide for a matrix for the `hand` to "connect" with and let it drive it's overall motion.
 
 | Object   | Attribute   | Direction
 |----------|-------------|-------

@@ -22,6 +22,29 @@ We will work with two assets.
 
 The arm and hand will each provide for an interface towards each other; the arm ultimately acting as *parent* for the hand, governing it's overall motion.
 
+### Working with the content
+
+You can follow along with this tutorial in the comfort of your own computing environment. In this way, you can get hands-on practice of really writing Pyblish plug-ins and also on using the recommended tools.
+
+The tutorial relies on the use of the Git versioning system for source code management. You don't need to know anything about Git to follow the tutorial other than how to install and run a few git commands.
+
+#### Install Git
+
+You can download and install Git from http://git-scm.com/download. Once installed you should have access to the git command line tool. The main commands that you will need to use are:
+
+- `git clone ...` : clone a remote repository onto your local machine
+- `git checkout ...` : check out a particular branch or a tagged version of the code to hack on
+
+### Download tutorial-1-man-with-hand
+
+Clone the `tutorial-1-man-with-hand` repository from GitHub by running the following command:
+
+```bash
+git clone https://github.com/pyblish/tutorial-1-man-and-hand.git
+```
+
+This command creates the `tutorial-1-man-with-hand` directory in your current directory.
+
 #### [`Designing the interface ->`](Designing the interface)
 
 

@@ -21,6 +21,6 @@ As each asset will provide for complementing interfaces, we need some way of det
 
 Before we move onto implementing these requirements, let's get you setup with the content for this tutorial.
 
-#### [`Setup ->`](Setup)
+#### [`Tutorial: Setup ->`](Tutorial: Setup)
 
 [assembly]: http://help.autodesk.com/cloudhelp/2015/ENU/Maya-Tech-Docs/CommandsPython/ls.html#flagassemblies

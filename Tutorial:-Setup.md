@@ -16,6 +16,8 @@ This resets your workspace to step 0 of the tutorial, which is a skeleton direct
 
 ### Wrapper
 
+![image](https://cloud.githubusercontent.com/assets/2152766/5592763/41c1ebce-91d9-11e4-9d87-dae094661eaf.png)
+
 The wrapper is a Python script that does a few simple things. Its primary objective is to initialise environment variables for use with Pyblish and plug-ins related to this tutorial.
 
 ```python

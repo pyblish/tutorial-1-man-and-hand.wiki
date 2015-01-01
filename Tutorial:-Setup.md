@@ -20,7 +20,7 @@ To follow along with this tutorial, you will need to install Pyblish and it's in
 
 1. Install Pyblish
 
- ```bash
+ ```cmd
 $ virtualenv pyblish-tutorial --no-site-packages
 $ pyblish-tutorial\Scripts\activate
 (pyblish-tutorial) $ pip install pyblish-maya

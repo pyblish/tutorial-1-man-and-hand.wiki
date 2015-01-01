@@ -34,3 +34,26 @@ PYBLISHINSTALLDIR = r"c:\Python27\lib\site-packages"
 Running the script should now bring you into Autodesk Maya and you'll notice two new items in your file-menu.
 
 ![image](https://cloud.githubusercontent.com/assets/2152766/5592747/8c02b70a-91d8-11e4-99e7-d4e39ae70bd0.png)
+
+1. Publish
+2. Validate
+
+The `Publish` button will initiate a publish using the current configuration. We'll talk more about configuring publishes in a bit.
+
+### Testing
+
+If you press `Publish` you will notice some output in your Script Editor.
+
+![image](https://cloud.githubusercontent.com/assets/2152766/5592770/bf6b862a-91d9-11e4-85e5-cb88c0118b32.png)
+
+**The output it split into three parts.**
+
+1. Statistics
+2. Process
+3. Results
+
+Statistics provides you with an overview of the currently running environment. This is useful in case something unexpected happens or if you are interested in knowing more about why things happened the way that they did.
+
+The processing part of the output is a live stream of events currently taking place during a publish. It will update to reflect what plug-in is currently processing and provide for any output generated for each of them, along with any warning or information messages.
+
+Finally, the results section provides users with a summary of what has happened. Typically resulting in a "Success" or "Failure" along with some message for further information.

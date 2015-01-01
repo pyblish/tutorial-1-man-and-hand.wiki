@@ -21,6 +21,6 @@ As each asset will provide for complementing interfaces, we need some way of det
 
 Next, we will have a look at implementing these requirements.
 
-### [`Implementing requirements ->`](Implementing requirements)
+#### [`Implementing requirements ->`](Implementing requirements)
 
 [assembly]: http://help.autodesk.com/cloudhelp/2015/ENU/Maya-Tech-Docs/CommandsPython/ls.html#flagassemblies

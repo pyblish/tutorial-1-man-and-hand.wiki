@@ -19,8 +19,8 @@ As each asset will provide for complementing interfaces, we need some way of det
 
 ![image](https://cloud.githubusercontent.com/assets/2152766/5592138/56332066-91af-11e4-8c60-1e452ce6f04a.png)
 
-Next, we will have a look at implementing these requirements.
+Before we move onto implementing these requirements, let's get you setup with the content for this tutorial.
 
-#### [`Implementing requirements ->`](Implementing requirements)
+#### [`Setup ->`](Setup)
 
 [assembly]: http://help.autodesk.com/cloudhelp/2015/ENU/Maya-Tech-Docs/CommandsPython/ls.html#flagassemblies

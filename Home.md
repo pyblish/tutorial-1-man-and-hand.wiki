@@ -15,7 +15,7 @@ It will consist of two assets.
 1. Arm
 2. Hand
 
-The arm will provide for an interface towards the hand, and the hand does the same for the arm; the arm ultimately acting as *parent* for the hand, governing it's overall motion. Whereas the hand provides detailed control over palm and fingers.
+The arm and hand will each provide for an interface towards each other; the arm ultimately acting as *parent* for the hand, governing it's overall motion. Whereas the hand provides detailed control over palm and fingers.
 
 #### [`Designing the interface ->`](Designing the interface)
 

@@ -8,5 +8,5 @@ Man and Hand tutorial
 - [[Tutorial: Setup|Tutorial: Setup]]
 - [[Implementing requirements|Implementing requirements]]
   - [[Setting up your workspace|Setting up your workspace]]
-  - [[Configuring a Maya wrapper|Configuring a Maya wrapper]]
+  - [[Maya wrapper|Maya wrapper]]
 - [[Tutorial: Breaking things|Tutorial: Breaking things]]

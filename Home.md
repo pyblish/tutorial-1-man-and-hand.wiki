@@ -33,9 +33,9 @@ You can download and install Git from http://git-scm.com/download. Once installe
 - `git clone   ` : clone a remote repository onto your local machine
 - `git checkout` : check out a particular branch or a tagged version of the code to hack on
 
-### Download Project Files
+### Download Tutorial Content
 
-Clone the `tutorial-1-man-with-hand` repository from GitHub by running the following command:
+Download the tutorial content by running the following command:
 
 ```bash
 git clone https://github.com/pyblish/tutorial-1-man-and-hand.git

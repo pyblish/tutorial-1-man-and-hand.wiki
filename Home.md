@@ -9,16 +9,16 @@
 
 ### Man and Hand
 
-This tutorial will illustrate how to synchronise assets by artists committing to a common interface. 
+This tutorial will illustrate how to synchronise assets by artists committing to a common interface.
 
-The goal of this practice is to allow for assets to pass through each stage of the pipeline as *quickly as possible*, thus allowing *more* artists to start working *earlier* thus making more use of the overall human resources throughout your organisation.
+The goal is to facilitate work on assets that somehow interact but require work to be performed by different artists. It could be a character or environment prop that needs to fit or align with some other asset, or data passing through departments - such as geometry being converted into pixels or animation curves baking into points. Really any scenario in which multiple artist collaborate on a single result, as is often the case in film, games or commercials.
 
 ##### Implementation
 
-It will consist of two assets.
+We will work with two assets.
 
-1. Arm
-2. Hand
+1. An arm
+2. A hand
 
 The arm and hand will each provide for an interface towards each other; the arm ultimately acting as *parent* for the hand, governing it's overall motion.
 

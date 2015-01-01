@@ -13,12 +13,12 @@ The goal is to facilitate work on assets that somehow interact but require work 
 
 ##### Implementation
 
-We will work with two assets.
+We will be working with two assets in this tutorial.
 
 1. An arm
 2. A hand
 
-The arm and hand will each provide for an interface towards each other; the arm ultimately acting as *parent* for the hand, governing it's overall motion.
+The arm and hand will each provide for an interface towards each other; the arm ultimately acting as *parent* for the hand, governing it's overall motion. They will then be assembled together into a final scene,
 
 ### Working with the content
 

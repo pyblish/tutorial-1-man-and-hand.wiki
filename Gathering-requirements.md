@@ -9,7 +9,7 @@ Before devising a publishing workflow for this synchronisation, let's take a mom
 
 ![image](https://cloud.githubusercontent.com/assets/2152766/5592131/ae5761d6-91ae-11e4-9ab4-319731532e9b.png)
 
-For an interface, let's decide that each asset must provide for attributes on it's top-level node - i.e. it's [`assembly`][assembly]. Every asset are guaranteed to have an assembly and are capable of storing the attributes we require.
+For an interface, let's decide that each asset must provide for attributes on it's top-level node - i.e. it's [`assembly`][assembly]. Every asset is guaranteed to have an assembly and is capable of storing the attributes we require.
 
 ### Input / Output
 

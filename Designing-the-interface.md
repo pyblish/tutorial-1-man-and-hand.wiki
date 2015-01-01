@@ -9,4 +9,4 @@ For an interface, the `arm` will provide for a matrix with which the `hand` will
 
 To accomplish this, we will create an attribute on each asset, one attribute will `emit` information from an object internal to the asset and the other will `connect` to this stream of information.
 
-### [`Gather Requirements ->`](Gathering requirements)
+### [`Gathering Requirements ->`](Gathering requirements)

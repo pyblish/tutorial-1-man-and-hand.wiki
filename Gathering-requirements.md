@@ -25,6 +25,6 @@ This will allow us to devise an arbitrary amount of outputs on one asset, and ha
 
 Before we move onto implementing these requirements, let's get you setup with the content for this tutorial.
 
-#### [`Tutorial - Setup ->`](Tutorial: Setup)
+#### [`Tutorial: Setup ->`](Tutorial%3A-Setup)
 
 [assembly]: http://help.autodesk.com/cloudhelp/2015/ENU/Maya-Tech-Docs/CommandsPython/ls.html#flagassemblies

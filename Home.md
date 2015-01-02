@@ -7,7 +7,7 @@
 
 ### Man and Hand
 
-This tutorial will illustrate how to two artists can work on separate assets that will eventually need to interact.
+This tutorial will illustrate how to two or more artists can work on separate assets that will eventually need to interact.
 
 The goal is to facilitate work on assets that somehow interact but require work to be performed by different artists. It could be a character or environment prop that needs to fit or align with some other asset, or data passing through departments - such as geometry being converted into pixels or animation curves baking into points. Really any scenario in which multiple artist collaborate on a single result, as is often the case in film, games or commercials.
 

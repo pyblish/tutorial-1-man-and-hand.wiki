@@ -15,7 +15,11 @@ For an interface, let's decide that each asset must provide for attributes on it
 
 ![image](https://cloud.githubusercontent.com/assets/2152766/5592135/da03df58-91ae-11e4-8f10-33e7bcc40da4.png)
 
-As each asset will provide for complementing interfaces, we need some way of determining the **role** of each attribute. Additionally, we need to devise some convention that will allow us to programmatically determine with which attribute a neighbouring attribute can interface with. This will allow us to devise an arbitrary amount of outputs on one asset, and have a one-to-many relationship between it and other assets of either partially or fully matching interfaces.
+As each asset will provide for complementing interfaces, we need some way of determining the **role** of each attribute that will allow us to programmatically determine with which attribute a neighbouring attribute can interface with.
+
+![image](https://cloud.githubusercontent.com/assets/2152766/5595247/9cfd7d82-9265-11e4-8184-ee33587e08dd.png)
+
+This will allow us to devise an arbitrary amount of outputs on one asset, and have a one-to-many relationship between it and other assets of either partially or fully matching interfaces.
 
 ![image](https://cloud.githubusercontent.com/assets/2152766/5592138/56332066-91af-11e4-8c60-1e452ce6f04a.png)
 
